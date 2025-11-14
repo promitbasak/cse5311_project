@@ -1,0 +1,11 @@
+geopandas 
+folium
+matplotlib
+networkx 
+numpy
+osmnx
+scikit-learn
+shapely
+streamlit
+streamlit-folium
+
